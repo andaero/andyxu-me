@@ -4,7 +4,7 @@ const posts = [
   {
     slug: "sunset",
     title: "sunset",
-    desc: "lagos, portugal",
+    desc: "ponta da piedade",
     date: "12-26-2026",
   },
   {
