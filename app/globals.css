@@ -1197,12 +1197,14 @@ a {
 
 .poem-layout {
   display: grid;
-  grid-template-columns: minmax(0, 440px) max-content;
+  grid-template-columns: max-content minmax(0, 440px);
+  justify-content: space-between;
   align-items: center;
   gap: 56px;
 }
 
 .poem-image {
+  order: 1;
   width: 100%;
   height: auto;
 }
@@ -1225,6 +1227,10 @@ a {
   .poem-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 36px;
+  }
+
+  .poem-image {
+    order: 0;
   }
 
   .poem h1,
