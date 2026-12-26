@@ -2,6 +2,12 @@ import Link from "next/link";
 
 const posts = [
   {
+    slug: "sunset",
+    title: "sunset",
+    desc: "ponta da piedade",
+    date: "12-26-2026",
+  },
+  {
     slug: "plaid",
     title: "PLaID++: A Preference-Aligned Language Model for Targeted Inorganic Materials Design",
     desc: "How do we design post-training methods that scale for discovering novel crystals?",
