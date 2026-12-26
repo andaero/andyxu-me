@@ -1186,3 +1186,49 @@ a {
   visibility: visible;
   transform: translateX(-50%) translateY(0);
 }
+
+/* ============================================================
+   Poems
+   ============================================================ */
+
+.poem-page {
+  max-width: 960px;
+}
+
+.poem-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 440px) max-content;
+  align-items: center;
+  gap: 56px;
+}
+
+.poem-image {
+  width: 100%;
+  height: auto;
+}
+
+.poem h1 {
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 400;
+  margin-bottom: 28px;
+}
+
+.poem p {
+  font-size: 22px;
+  line-height: 1.7;
+  margin-bottom: 0;
+  color: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+  .poem-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .poem h1,
+  .poem p {
+    font-size: 19px;
+  }
+}
